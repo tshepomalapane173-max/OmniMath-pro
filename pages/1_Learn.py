@@ -17,6 +17,7 @@ LESSONS = {
                     "name": "Linear Balance",
                     "prompt": "Solve for $x$:",
                     "latex": "2x = 14",
+                    "preview": "2x = 14",
                     "ans": "7",
                     "type": "num",
                     "chips": ["5", "7", "9", "12"],
@@ -27,6 +28,7 @@ LESSONS = {
                     "name": "Fraction Match",
                     "prompt": "Find the missing numerator $x$:",
                     "latex": "\\frac{x}{8} = \\frac{3}{8}",
+                    "preview": "x/8 = 3/8",
                     "ans": "3",
                     "type": "num",
                     "chips": ["2", "3", "6", "8"],
@@ -37,6 +39,7 @@ LESSONS = {
                     "name": "Two-Step Solve",
                     "prompt": "Solve for $x$:",
                     "latex": "3x + 4 = 19",
+                    "preview": "3x + 4 = 19",
                     "ans": "5",
                     "type": "num",
                     "chips": ["4", "5", "6", "8"],
@@ -47,6 +50,7 @@ LESSONS = {
                     "name": "Substitution",
                     "prompt": "Evaluate when $x = 4$:",
                     "latex": "5x - 6",
+                    "preview": "5x - 6 (x=4)",
                     "ans": "14",
                     "type": "num",
                     "chips": ["12", "14", "16", "20"],
@@ -66,6 +70,7 @@ LESSONS = {
                     "name": "Shift Constant",
                     "prompt": "Solve for $x$:",
                     "latex": "x + 9 = 21",
+                    "preview": "x + 9 = 21",
                     "ans": "12",
                     "type": "num",
                     "chips": ["10", "12", "14", "30"],
@@ -76,6 +81,7 @@ LESSONS = {
                     "name": "Negative Coefficient",
                     "prompt": "Solve for $x$:",
                     "latex": "-4x = 24",
+                    "preview": "-4x = 24",
                     "ans": "-6",
                     "type": "num",
                     "chips": ["-8", "-6", "6", "20"],
@@ -86,6 +92,7 @@ LESSONS = {
                     "name": "Brackets First",
                     "prompt": "Solve for $x$:",
                     "latex": "2(x - 3) = 10",
+                    "preview": "2(x - 3) = 10",
                     "ans": "8",
                     "type": "num",
                     "chips": ["5", "6", "8", "13"],
@@ -96,6 +103,7 @@ LESSONS = {
                     "name": "Variables Both Sides",
                     "prompt": "Solve for $x$:",
                     "latex": "5x = 2x + 15",
+                    "preview": "5x = 2x + 15",
                     "ans": "5",
                     "type": "num",
                     "chips": ["3", "5", "7", "15"],
@@ -115,6 +123,7 @@ LESSONS = {
                     "name": "Product Law",
                     "prompt": "Evaluate:",
                     "latex": "2^3 \\times 2^2",
+                    "preview": "2³ × 2²",
                     "ans": "32",
                     "type": "num",
                     "chips": ["12", "20", "32", "64"],
@@ -125,6 +134,7 @@ LESSONS = {
                     "name": "Quotient Law",
                     "prompt": "Evaluate:",
                     "latex": "3^4 \\div 3^2",
+                    "preview": "3⁴ ÷ 3²",
                     "ans": "9",
                     "type": "num",
                     "chips": ["3", "6", "9", "27"],
@@ -135,6 +145,7 @@ LESSONS = {
                     "name": "Power Sum",
                     "prompt": "Evaluate:",
                     "latex": "5^2 + 2^3",
+                    "preview": "5² + 2³",
                     "ans": "33",
                     "type": "num",
                     "chips": ["17", "25", "31", "33"],
@@ -145,6 +156,7 @@ LESSONS = {
                     "name": "Index Equation",
                     "prompt": "Solve for $x$:",
                     "latex": "2^x = 16",
+                    "preview": "2ˣ = 16",
                     "ans": "4",
                     "type": "num",
                     "chips": ["3", "4", "6", "8"],
@@ -164,6 +176,7 @@ LESSONS = {
                     "name": "3-4-5 Triad",
                     "prompt": "Find hypotenuse $c$:",
                     "latex": "c = \\sqrt{3^2 + 4^2}",
+                    "preview": "√(3² + 4²)",
                     "ans": "5",
                     "type": "num",
                     "chips": ["5", "7", "12", "25"],
@@ -174,6 +187,7 @@ LESSONS = {
                     "name": "5-12-13 Triad",
                     "prompt": "Find hypotenuse $c$:",
                     "latex": "c = \\sqrt{5^2 + 12^2}",
+                    "preview": "√(5² + 12²)",
                     "ans": "13",
                     "type": "num",
                     "chips": ["10", "13", "15", "17"],
@@ -184,6 +198,7 @@ LESSONS = {
                     "name": "Scaled Triad",
                     "prompt": "Find hypotenuse $c$:",
                     "latex": "c = \\sqrt{6^2 + 8^2}",
+                    "preview": "√(6² + 8²)",
                     "ans": "10",
                     "type": "num",
                     "chips": ["8", "10", "12", "14"],
@@ -194,6 +209,7 @@ LESSONS = {
                     "name": "Missing Leg",
                     "prompt": "Find leg $b$:",
                     "latex": "b = \\sqrt{15^2 - 9^2}",
+                    "preview": "√(15² - 9²)",
                     "ans": "12",
                     "type": "num",
                     "chips": ["6", "9", "12", "18"],
@@ -215,6 +231,7 @@ LESSONS = {
                     "name": "Power Rule I",
                     "prompt": "Find $\\frac{dy}{dx}$:",
                     "latex": "y = 3x^2",
+                    "preview": "d/dx (3x²)",
                     "ans": "6*x",
                     "type": "sym",
                     "chips": ["6*x", "3*x", "9*x^2", "6"],
@@ -225,6 +242,7 @@ LESSONS = {
                     "name": "Power Rule II",
                     "prompt": "Find $\\frac{dy}{dx}$:",
                     "latex": "y = 4x^3",
+                    "preview": "d/dx (4x³)",
                     "ans": "12*x^2",
                     "type": "sym",
                     "chips": ["12*x^2", "7*x^2", "12*x^3", "4*x^2"],
@@ -235,6 +253,7 @@ LESSONS = {
                     "name": "Sum Rule",
                     "prompt": "Find $\\frac{d}{dx}$:",
                     "latex": "2x^3 + 5x",
+                    "preview": "d/dx (2x³ + 5x)",
                     "ans": "6*x^2 + 5",
                     "type": "sym",
                     "chips": ["6*x^2 + 5", "6*x^2", "2*x^2 + 5", "6*x + 5"],
@@ -245,6 +264,7 @@ LESSONS = {
                     "name": "Point Slope",
                     "prompt": "Evaluate $f'(2)$ for $f(x) = x^2$:",
                     "latex": "f'(2)",
+                    "preview": "f'(2) for x²",
                     "ans": "4",
                     "type": "num",
                     "chips": ["2", "4", "6", "8"],
@@ -264,6 +284,7 @@ LESSONS = {
                     "name": "Function Output",
                     "prompt": "Find $f(3)$ for $f(x) = 2x^2 - 1$:",
                     "latex": "f(3)",
+                    "preview": "f(3) = 2(9) - 1",
                     "ans": "17",
                     "type": "num",
                     "chips": ["11", "17", "18", "19"],
@@ -274,6 +295,7 @@ LESSONS = {
                     "name": "Y-Intercept",
                     "prompt": "y-intercept of $y = 3(x-2)^2 + 5$:",
                     "latex": "y(0)",
+                    "preview": "y(0)",
                     "ans": "17",
                     "type": "num",
                     "chips": ["5", "11", "17", "21"],
@@ -284,6 +306,7 @@ LESSONS = {
                     "name": "Turning X",
                     "prompt": "x-value of turning point for $y=(x+4)^2-3$:",
                     "latex": "x_{tp}",
+                    "preview": "x_tp",
                     "ans": "-4",
                     "type": "num",
                     "chips": ["-4", "-3", "3", "4"],
@@ -294,6 +317,7 @@ LESSONS = {
                     "name": "Turning Y",
                     "prompt": "y-value of turning point for $y=(x+4)^2-3$:",
                     "latex": "y_{tp}",
+                    "preview": "y_tp",
                     "ans": "-3",
                     "type": "num",
                     "chips": ["-4", "-3", "3", "4"],
@@ -313,6 +337,7 @@ LESSONS = {
                     "name": "Largest Root",
                     "prompt": "Largest root of:",
                     "latex": "x^2 - 5x + 6 = 0",
+                    "preview": "x² - 5x + 6 = 0",
                     "ans": "3",
                     "type": "num",
                     "chips": ["2", "3", "5", "6"],
@@ -323,6 +348,7 @@ LESSONS = {
                     "name": "Difference of Squares",
                     "prompt": "Positive root of:",
                     "latex": "x^2 - 9 = 0",
+                    "preview": "x² - 9 = 0",
                     "ans": "3",
                     "type": "num",
                     "chips": ["-3", "3", "6", "9"],
@@ -333,6 +359,7 @@ LESSONS = {
                     "name": "Mixed Signs",
                     "prompt": "Positive root of:",
                     "latex": "x^2 + x - 12 = 0",
+                    "preview": "x² + x - 12 = 0",
                     "ans": "3",
                     "type": "num",
                     "chips": ["2", "3", "4", "6"],
@@ -343,6 +370,7 @@ LESSONS = {
                     "name": "Sum of Roots",
                     "prompt": "Sum of roots of:",
                     "latex": "x^2 - 7x + 10 = 0",
+                    "preview": "x² - 7x + 10 = 0",
                     "ans": "7",
                     "type": "num",
                     "chips": ["5", "7", "10", "12"],
@@ -362,6 +390,7 @@ LESSONS = {
                     "name": "Common Difference",
                     "prompt": "Next term in $3, 7, 11, 15, \\dots$:",
                     "latex": "T_5",
+                    "preview": "T₅",
                     "ans": "19",
                     "type": "num",
                     "chips": ["17", "18", "19", "21"],
@@ -372,6 +401,7 @@ LESSONS = {
                     "name": "Common Ratio",
                     "prompt": "Next term in $2, 6, 18, \\dots$:",
                     "latex": "T_4",
+                    "preview": "T₄",
                     "ans": "54",
                     "type": "num",
                     "chips": ["24", "36", "54", "72"],
@@ -382,6 +412,7 @@ LESSONS = {
                     "name": "Arithmetic Sum",
                     "prompt": "Sum of first 4 terms of $2, 4, 6, 8$:",
                     "latex": "S_4",
+                    "preview": "S₄",
                     "ans": "20",
                     "type": "num",
                     "chips": ["16", "18", "20", "24"],
@@ -392,6 +423,7 @@ LESSONS = {
                     "name": "Nth Term",
                     "prompt": "Find $T_6$ for $T_n = 3n + 1$:",
                     "latex": "T_6",
+                    "preview": "T₆",
                     "ans": "19",
                     "type": "num",
                     "chips": ["16", "18", "19", "21"],
@@ -411,20 +443,18 @@ PHASE_THEMES = {
         "accent": "#fbbf24",
         "accent_bright": "#fde047",
         "accent_bg": "rgba(251, 191, 36, 0.16)",
-        "accent_glow": "rgba(251, 191, 36, 0.30)",
-        "ribbon": "rgba(251, 191, 36, 0.25)",
+        "accent_glow": "rgba(251, 191, 36, 0.28)",
+        "ribbon": "rgba(251, 191, 36, 0.28)",
         "btn_grad": "linear-gradient(90deg, #d97706, #fbbf24)",
-        "btn_text": "#090b14",
         "grade_label": "GRADES 7–9 · LEARNING PATH",
     },
     "FET Advanced": {
         "accent": "#f43f5e",
         "accent_bright": "#fb7185",
         "accent_bg": "rgba(244, 63, 94, 0.16)",
-        "accent_glow": "rgba(244, 63, 94, 0.32)",
-        "ribbon": "rgba(244, 63, 94, 0.28)",
+        "accent_glow": "rgba(244, 63, 94, 0.30)",
+        "ribbon": "rgba(244, 63, 94, 0.30)",
         "btn_grad": "linear-gradient(90deg, #be123c, #f43f5e)",
-        "btn_text": "#fff1f2",
         "grade_label": "GRADES 10–12 · LEARNING PATH",
     },
 }
@@ -460,14 +490,13 @@ accent_bg = theme["accent_bg"]
 accent_glow = theme["accent_glow"]
 ribbon_stroke = theme["ribbon"]
 btn_grad = theme["btn_grad"]
-btn_text = theme["btn_text"]
 grade_label = theme["grade_label"]
 
 sr_active = phase == "Senior Phase"
 fet_active = phase == "FET Advanced"
 
 # ==========================================
-# 3. THEME CSS (PHASE-LOCKED ACCENTS)
+# 3. THEME CSS (CLEAN BUTTONS & WINDING RIBBON)
 # ==========================================
 st.markdown(
     f"""
@@ -477,68 +506,80 @@ st.markdown(
         background: radial-gradient(circle at 50% 0%, #11152c 0%, #050814 58%, #040610 100%);
         color: #f8fafc;
         font-family: 'Inter', sans-serif;
-        padding-bottom: 92px;
+        padding-bottom: 96px;
       }}
-      .om-pills {{ display:flex; gap:8px; flex-wrap:wrap; }}
+      .om-pills {{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; }}
       .om-pill {{
         border-radius:999px; padding:5px 11px; font-size:12px; font-weight:700;
-        border:1px solid rgba(255,255,255,0.12); background:rgba(19,18,39,0.9);
+        border:1px solid rgba(255,255,255,0.12); background:rgba(19,18,39,0.92);
       }}
       .om-phase-banner {{
         background:linear-gradient(180deg, {accent_bg} 0%, rgba(16,15,34,0.94) 100%);
-        border:1.6px solid {accent}; border-radius:20px; padding:20px 22px; margin:12px 0 22px 0;
+        border:1.6px solid {accent}; border-radius:20px; padding:20px 22px; margin:14px 0 18px 0;
         box-shadow:0 0 26px {accent_glow};
       }}
       .om-prog-track {{
         height:6px; background:rgba(255,255,255,0.12); border-radius:999px;
         overflow:hidden; margin:12px 0 6px 0;
       }}
-      .om-prog-fill {{
-        height:100%; background:{btn_grad}; border-radius:999px;
+      .om-prog-fill {{ height:100%; background:{btn_grad}; border-radius:999px; }}
+
+      /* Phase selector pills (no ghost overlays) */
+      .st-key-btn_sr button {{
+        border-radius:999px !important;
+        border:1.8px solid {'#fbbf24' if sr_active else 'rgba(251,191,36,0.35)'} !important;
+        background:{'rgba(251,191,36,0.20)' if sr_active else 'rgba(19,18,39,0.9)'} !important;
+        color:#fde047 !important;
+        font-weight:800 !important;
+        box-shadow:{'0 0 18px rgba(251,191,36,0.28)' if sr_active else 'none'} !important;
       }}
-      .om-path-stage {{
-        position:relative; max-width:440px; margin:0 auto 24px auto; padding:8px 0 18px 0;
+      .st-key-btn_fet button {{
+        border-radius:999px !important;
+        border:1.8px solid {'#f43f5e' if fet_active else 'rgba(244,63,94,0.35)'} !important;
+        background:{'rgba(244,63,94,0.20)' if fet_active else 'rgba(19,18,39,0.9)'} !important;
+        color:#fb7185 !important;
+        font-weight:800 !important;
+        box-shadow:{'0 0 18px rgba(244,63,94,0.30)' if fet_active else 'none'} !important;
       }}
-      .om-path-svg {{
-        position:absolute; left:0; top:24px; width:100%; height:92%;
-        pointer-events:none; z-index:0;
-      }}
+
+      /* Staggered node cards */
       .om-node-card {{
-        position:relative; z-index:1; border-radius:22px; padding:18px 16px;
-        text-align:center; backdrop-filter:blur(8px);
+        border-radius:22px; padding:18px 16px; text-align:center;
       }}
       .om-node-active {{
-        background:linear-gradient(180deg, {accent_bg} 0%, rgba(17,15,35,0.96) 100%);
+        background:linear-gradient(180deg, {accent_bg} 0%, rgba(17,15,35,0.97) 100%);
         border:1.8px solid {accent};
         box-shadow:0 0 28px {accent_glow};
       }}
       .om-node-done {{
-        background:linear-gradient(180deg, rgba(16,185,129,0.16) 0%, rgba(17,15,35,0.96) 100%);
+        background:linear-gradient(180deg, rgba(16,185,129,0.16) 0%, rgba(17,15,35,0.97) 100%);
         border:1.8px solid #34d399;
       }}
       .om-node-locked {{
-        background:rgba(16,15,33,0.90);
+        background:rgba(16,15,33,0.92);
         border:1px solid rgba(255,255,255,0.08);
       }}
       .om-icon-box {{
-        width:50px; height:50px; border-radius:14px; margin:0 auto 10px auto;
-        display:flex; align-items:center; justify-content:center; font-size:22px; font-weight:800;
+        width:52px; height:52px; border-radius:15px; margin:0 auto 10px auto;
+        display:flex; align-items:center; justify-content:center; font-size:22px; font-weight:900;
       }}
+      .om-connector-wrap {{
+        display:flex; justify-content:center; height:44px; margin:2px 0;
+      }}
+
+      /* Sheet popup */
       .om-sheet {{
         background:linear-gradient(180deg, #171533 0%, #0d0c1f 100%);
         border:1.8px solid {accent}; border-radius:22px; padding:18px;
-        margin:12px 0 20px 0; box-shadow:0 16px 36px rgba(0,0,0,0.55);
+        margin:12px 0 18px 0; box-shadow:0 16px 36px rgba(0,0,0,0.55);
       }}
       .om-sheet-row {{
-        display:flex; justify-content:space-between; align-items:center;
+        display:flex; justify-content:space-between; align-items:center; gap:10px;
         background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08);
         border-radius:12px; padding:10px 12px; margin-top:8px; font-size:13px;
       }}
-      /* Phase selector buttons tinted to each track's signature color */
-      div[data-testid="stHorizontalBlock"] .stButton > button {{
-        border-radius:999px !important;
-        font-weight:700 !important;
-      }}
+
+      /* Bottom nav */
       .om-bottom-nav {{
         position:fixed; left:0; right:0; bottom:0; z-index:999;
         display:flex; justify-content:space-around; align-items:center;
@@ -550,16 +591,14 @@ st.markdown(
         text-decoration:none; color:#94a3b8; font-size:11px; font-weight:600;
         padding:6px 12px; border-radius:14px;
       }}
-      .om-nav-active {{
-        background:#38bdf8; color:#050814 !important; font-weight:800;
-      }}
+      .om-nav-active {{ background:#38bdf8; color:#050814 !important; font-weight:800; }}
     </style>
     """,
     unsafe_allow_html=True,
 )
 
 # Top HUD pills + EN/AF toggle
-h_left, h_right = st.columns([4, 1])
+h_left, h_right = st.columns([4.2, 1.0])
 with h_left:
     st.markdown(
         f"""
@@ -572,7 +611,7 @@ with h_left:
         unsafe_allow_html=True,
     )
 with h_right:
-    if st.button(st.session_state.lang, key="lang_toggle"):
+    if st.button(st.session_state.lang, key="lang_toggle", use_container_width=True):
         st.session_state.lang = "AF" if st.session_state.lang == "EN" else "EN"
         st.rerun()
 
@@ -589,7 +628,7 @@ if st.session_state.runner_unit is not None:
 
     c_back, c_bar = st.columns([1.2, 4.8])
     with c_back:
-        if st.button("✕ Exit", key="exit_runner"):
+        if st.button("✕ Exit", key="exit_runner", use_container_width=True):
             st.session_state.runner_unit = None
             st.session_state.runner_step = 0
             st.session_state.runner_feedback = None
@@ -618,7 +657,7 @@ if st.session_state.runner_unit is not None:
 
     chip_cols = st.columns(len(item["chips"]))
     for c_i, chip in enumerate(item["chips"]):
-        if chip_cols[c_i].button(chip, key=f"chip_{unit['id']}_{step}_{c_i}"):
+        if chip_cols[c_i].button(chip, key=f"chip_{unit['id']}_{step}_{c_i}", use_container_width=True):
             st.session_state[draft_key] = chip
             st.session_state.runner_feedback = None
             st.rerun()
@@ -683,25 +722,13 @@ st.markdown("<span style='color:#38bdf8;font-size:11px;font-weight:800;letter-sp
 st.markdown("<h1 style='margin:4px 0 6px 0;font-size:32px;'>Choose a learning phase</h1>", unsafe_allow_html=True)
 st.markdown("<p style='color:#94a3b8;margin:0 0 14px 0;font-size:14px;'>Choose a lesson to begin your learning path.</p>", unsafe_allow_html=True)
 
-p1, p2 = st.columns([1.15, 1.15])
+p1, p2 = st.columns(2)
 with p1:
-    sr_bg = "rgba(251,191,36,0.18)" if sr_active else "rgba(19,18,39,0.85)"
-    sr_border = "#fbbf24" if sr_active else "rgba(251,191,36,0.28)"
-    st.markdown(
-        f"<div style='border:1.5px solid {sr_border};background:{sr_bg};border-radius:999px;padding:2px 6px;margin-bottom:-46px;pointer-events:none;text-align:center;color:#fbbf24;font-weight:800;font-size:13px;'>Σ Senior Phase</div>",
-        unsafe_allow_html=True,
-    )
     if st.button("Σ Senior Phase", key="btn_sr", use_container_width=True):
         st.session_state.phase = "Senior Phase"
         st.session_state.sheet_idx = None
         st.rerun()
 with p2:
-    fet_bg = "rgba(244,63,94,0.18)" if fet_active else "rgba(19,18,39,0.85)"
-    fet_border = "#f43f5e" if fet_active else "rgba(244,63,94,0.28)"
-    st.markdown(
-        f"<div style='border:1.5px solid {fet_border};background:{fet_bg};border-radius:999px;padding:2px 6px;margin-bottom:-46px;pointer-events:none;text-align:center;color:#fb7185;font-weight:800;font-size:13px;'>∫ FET Advanced</div>",
-        unsafe_allow_html=True,
-    )
     if st.button("∫ FET Advanced", key="btn_fet", use_container_width=True):
         st.session_state.phase = "FET Advanced"
         st.session_state.sheet_idx = None
@@ -755,7 +782,7 @@ if st.session_state.sheet_idx is not None:
             f"""
             <div class="om-sheet-row">
               <span><b style="color:{col_m};margin-right:8px;">{mark}</b>{it['name']}</span>
-              <span style="color:#94a3b8;font-family:monospace;">{it['latex']}</span>
+              <span style="color:#cbd5e1;font-weight:600;">{it['preview']}</span>
             </div>
             """,
             unsafe_allow_html=True,
@@ -778,22 +805,19 @@ if st.session_state.sheet_idx is not None:
 # ==========================================
 # 7. WINDING S-CURVE PATH & STAGGERED CARDS
 # ==========================================
-st.markdown(
-    f"""
-    <div class="om-path-stage">
-      <svg class="om-path-svg" viewBox="0 0 400 720" preserveAspectRatio="none">
-        <path d="M 200 60 C 350 130, 355 210, 295 270 C 215 345, 75 360, 105 450 C 135 535, 315 545, 225 655"
-              fill="none" stroke="{ribbon_stroke}" stroke-width="22" stroke-linecap="round" />
-      </svg>
-    """,
-    unsafe_allow_html=True,
-)
-
+# Positive weights only so st.columns never raises StreamlitInvalidColumnSpecError
 layout_cols = [
-    [0.4, 2.2, 0.4],
-    [1.2, 2.2, 0.0],
-    [0.0, 2.2, 1.2],
-    [0.6, 2.2, 0.6],
+    [0.35, 2.3, 0.35],   # centered
+    [0.95, 2.3, 0.15],   # shifted right
+    [0.15, 2.3, 0.95],   # shifted left
+    [0.55, 2.3, 0.55],   # centered
+]
+
+# SVG connector paths matching the exact column shift direction between rows
+connector_paths = [
+    "M 110 2 C 190 14, 240 28, 255 42",   # center -> right
+    "M 255 2 C 235 20, 125 24, 105 42",   # right -> left
+    "M 105 2 C 130 22, 185 30, 200 42",   # left -> center
 ]
 
 for i, unit in enumerate(units):
@@ -837,9 +861,18 @@ for i, unit in enumerate(units):
             st.rerun()
 
     if i < len(units) - 1:
-        st.markdown("<div style='height:26px;'></div>", unsafe_allow_html=True)
-
-st.markdown("</div>", unsafe_allow_html=True)
+        seg_d = connector_paths[i % len(connector_paths)]
+        seg_stroke = "#34d399" if is_done else ribbon_stroke
+        st.markdown(
+            f"""
+            <div class="om-connector-wrap">
+              <svg viewBox="0 0 360 44" style="width:100%;max-width:360px;height:44px;overflow:visible;">
+                <path d="{seg_d}" fill="none" stroke="{seg_stroke}" stroke-width="14" stroke-linecap="round" />
+              </svg>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
 
 # ==========================================
 # 8. FIXED BOTTOM NAVIGATION BAR
